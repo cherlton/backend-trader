@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake Payment Test</title>
+</head>
+<body>
+  <h2>Test Book Purchase (Simulated Payment)</h2>
+  <form action="/api/payment/initiate" method="post">
+    <label>Amount:</label><br>
+    <input type="text" name="amount" value="250.00"><br><br>
+
+    <label>Item Name:</label><br>
+    <input type="text" name="item_name" value="Python Programming"><br><br>
+
+    <label>Book ID:</label><br>
+    <input type="text" name="book_id" value="1"><br><br>
+
+    <label>Card Number:</label><br>
+    <input type="text" name="card_number" value="4111111111111111"><br><br>
+
+    <label>CVV:</label><br>
+    <input type="text" name="cvv" value="123"><br><br>
+
+    <label>Account Number:</label><br>
+    <input type="text" name="account_number" value="987654"><br><br>
+
+    <button type="submit">Pay Now</button>
+  </form>
+</body>
+</html>
